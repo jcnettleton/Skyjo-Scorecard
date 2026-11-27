@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="cardBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.12" />
+    </linearGradient>
+    <linearGradient id="cardFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+  </defs>
+
+  <!-- App Icon Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+
+  <!-- Back Card (tilted left) -->
+  <g transform="translate(256 256) rotate(-10) translate(-256 -256)">
+    <rect x="136" y="106" width="210" height="290" rx="28" fill="url(#cardBack)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="4" />
+  </g>
+
+  <!-- Front Card (tilted right) -->
+  <g transform="translate(256 256) rotate(5) translate(-256 -256)">
+    <rect x="156" y="112" width="216" height="296" rx="28" fill="url(#cardFront)" />
+    <rect x="176" y="132" width="176" height="256" rx="18" fill="none" stroke="#0284c7" stroke-opacity="0.22" stroke-width="4" />
+    <!-- Score lines / Skyjo number motif -->
+    <text x="264" y="286" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="120" fill="#0f172a">-2</text>
+  </g>
+</svg>
