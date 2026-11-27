@@ -73,7 +73,7 @@ export default function App() {
     : rounds.length + 1
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100">
+    <div className="flex min-h-dvh flex-col bg-slate-50 text-slate-900 transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100">
       <Header
         phase={phase}
         canUndo={rounds.length > 0 && !gameIsOver}
@@ -83,7 +83,7 @@ export default function App() {
         onRequestNewGame={() => setConfirmNewGameOpen(true)}
       />
 
-      <main className="mx-auto max-w-4xl px-4 py-6 pb-24 sm:px-6 sm:py-8">
+      <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-6 pb-8 sm:px-6 sm:py-8">
         {phase === 'setup' ? (
           <SetupScreen onStartGame={startGame} />
         ) : (
@@ -127,7 +127,7 @@ export default function App() {
         )}
       </main>
 
-      <footer className="pb-6 text-center text-xs font-medium text-slate-400 dark:text-slate-600">
+      <footer className="py-4 text-center text-xs font-medium text-slate-400 dark:text-slate-600">
         John Nettleton · Skyjo Scorecard
       </footer>
 
