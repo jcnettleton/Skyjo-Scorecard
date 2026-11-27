@@ -73,7 +73,7 @@ export default function App() {
     : rounds.length + 1
 
   return (
-    <div className="flex min-h-dvh flex-col bg-slate-50 text-slate-900 transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100">
+    <div className="flex min-h-full flex-col bg-slate-50 text-slate-900 transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100">
       <Header
         phase={phase}
         canUndo={rounds.length > 0 && !gameIsOver}
